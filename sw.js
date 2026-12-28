@@ -1,4 +1,4 @@
-const CACHE = 'dawen-v24';
+const CACHE = 'dawen-v25';
 const FILES = ['./', 'index.html', 'manifest-ar.webmanifest', 'manifest-en.webmanifest',
   'icons/icon-ar-192.png', 'icons/icon-ar-512.png', 'icons/icon-en-192.png', 'icons/icon-en-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
